@@ -1,4 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "hono",
   "crons": [{ "path": "/cron/keepalive", "schedule": "0 6 * * *" }]
 }
