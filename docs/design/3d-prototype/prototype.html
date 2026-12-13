@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sulaiman T · 3D line map (prototype)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="scene"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="brand"><span class="roundel"></span>sulaiman <span class="muted">· line map</span></div>
+    <div class="toggle">
+      <a href="http://localhost:3000">Open real site</a>
+      <span class="on">3D city</span>
+    </div>
+    <a class="contact" href="#">Contact</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="eyebrow">NETWORK MAP · 3D · 2016 → NOW</div>
+    <h1>Sulaiman T</h1>
+    <p>Senior Backend Engineer, Bengaluru</p>
+  </section>
+
+  <!-- Ticket card -->
+  <article class="ticket" id="ticket"></article>
+
+  <!-- Legend -->
+  <nav class="legend" id="legend"></nav>
+
+  <div class="hint">drag to orbit · scroll to zoom · click a building</div>
+
+  <!-- Station Master chat -->
+  <aside class="chat">
+    <div class="chat-head">
+      <div class="kiosk">i</div>
+      <div>
+        <div class="chat-title">Station Master</div>
+        <div class="chat-sub"><span class="dot"></span>online · answers about Sulaiman's work</div>
+      </div>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="tickets" id="suggestions"></div>
+    <form class="chat-input" id="chatForm">
+      <input id="chatInput" placeholder="Ask about his work…" autocomplete="off" />
+      <button type="submit">→</button>
+    </form>
+  </aside>
+
+  <script src="bundle.js"></script>
+</body>
+</html>
